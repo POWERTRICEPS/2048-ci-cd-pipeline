@@ -1,5 +1,5 @@
 
-## This project demonstrates a CI/CD pipeline for the 2048 game using:
+# This project demonstrates a CI/CD pipeline for the 2048 game using:
 
 - **AWS EC2** (Jenkins build server)
 - **Docker** (containerization)
